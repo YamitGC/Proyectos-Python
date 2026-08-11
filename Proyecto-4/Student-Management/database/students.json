@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "name": "Yamit",
+        "age": 20,
+        "program": "engineering",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "name": "Saeb",
+        "age": 20,
+        "program": "engineering",
+        "status": "inactive"
+    },
+    {
+        "id": 1234,
+        "name": "Diego ",
+        "age": 12,
+        "program": "health field",
+        "status": "inactive"
+    }
+]
